@@ -77,7 +77,7 @@ public class MainActivity extends Activity {
             String apiKey = BAGIAN_1 + BAGIAN_2;
 
             JSONObject json = new JSONObject();
-            json.put("model", "nousresearch/hermes-3-llama-3.1-405b"); 
+            json.put("model", "openrouter/free"); 
             json.put("temperature", 0.9);
             json.put("max_tokens", 2048);
 
